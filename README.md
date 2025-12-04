@@ -12,7 +12,7 @@
 3. В6вод значения:
    - `N` — целое число
 4. цикл **for**
-   -  `i = 1` → инициализация
+   -  `i = 2` → инициализация
    -  `i <= n` → условие
    -  `i++` → изменение
 5. Вычисление
@@ -25,3 +25,40 @@
    
 ### Блок-схема
 <img width="395" height="860" alt="image" src="https://github.com/user-attachments/assets/44816cd9-db02-4e63-a998-eb7419ca3c51" />
+
+## 2. Реализация программы
+```
+#include <stdio.h>
+#include <locale.h>
+#include <math.h>
+
+int main() {
+    setlocale(LC_ALL, "RUS");
+    // B - 2
+    int N;
+    double p = 1.0;
+
+    printf("Введите целое число N: ");
+    scanf("%d", &N);
+
+    p = 1.1;
+    printf("1.1");
+
+    for (int i = 2; i <= N; i++) {
+        double x = 1.0 + i / 10.0;
+        p *= x;
+        printf(" * %.1f", x);
+    }
+
+    printf(" = %f\n", p);
+    return 0;
+}
+```
+
+## 3. Результаты работы программы
+
+<img width="1987" height="363" alt="image" src="https://github.com/user-attachments/assets/0a490c68-e424-4774-85cb-bd1e8961143a" />
+
+
+## 4. Информация о разработчике
+### Ахмедов О.З. бИПТ-252
